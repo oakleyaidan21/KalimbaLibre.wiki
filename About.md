@@ -1,5 +1,3 @@
-# About
-
 ## What is a Kalimba?
 
 A kalimba (otherwise known as the mbira) is an African instrument consisting of a hollow, wooden box with several metal tines corresponding to common musical tones attached to it. One plucks the tines in order to play notes. 
