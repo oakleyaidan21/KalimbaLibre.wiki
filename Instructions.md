@@ -1,5 +1,3 @@
-# Instructions
-
 You can find instructions for each page of the website here.
 
 ## First time accessing Kalimba Libre?
