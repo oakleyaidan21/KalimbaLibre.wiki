@@ -24,14 +24,7 @@ In the middle, you'll see a visual representation of the kalimba. Drag your mous
 
 #### Note Selector
 
-On the right is the last of the important components: the Note Selector. Right now, it will be filled with numbered buttons. Each button corresponds to a unit of rhythm, i.e.: 
-- 1 = whole note
-- 2 = half note
-- 4 = quarter note
-- 8 = eighth note
-- etc.
-
-You can see which note is selected by looking at the last blue square in the selector. Eventually, I'll switch these buttons to be icons of the actual notes they represent. 
+On the right is the last of the important components: the Note Selector. Right now, it will be filled with buttons with icons corresponding to a rhythm. Click a note to select it as the note you want to place onto the kalimba.
 
 There are also buttons for dotting notes, making notes rest, and tying notes together. Dotting and Resting is self explanatory, but right now there are some caveats for tying notes together:
 
